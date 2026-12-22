@@ -1,0 +1,226 @@
+Data Analytics Using Power BI – 3 Months Course Syllabus
+ 3 Months – 12 Weeks
+ Beginner to Advanced
+ Practical + Projects
+
+
+Module 1: Introduction to Data Analytics
+- What is Data Analytics?
+- Types of Data Analytics
+- Descriptive Analytics
+- Diagnostic Analytics
+- Predictive Analytics
+- Prescriptive Analytics
+- Data Analyst roles and responsibilities
+- Data Analytics life cycle
+- Business requirements and KPI identification
+- Understanding business problems using data
+  
+Module 2: Advanced Excel for Data Analytics
+- Excel interface and workbook management
+- Data cleaning and formatting
+- Sorting and filtering
+- Conditional Formatting
+- Data Validation
+- IF, IFS and nested IF
+- SUMIF, SUMIFS, COUNTIF, COUNTIFS
+- VLOOKUP, HLOOKUP and XLOOKUP
+- INDEX and MATCH
+- Text and Date functions
+- Pivot Tables and Pivot Charts
+- Excel dashboards
+- Data analysis using Excel
+  
+Module 3: SQL for Data Analytics
+- Introduction to databases and SQL
+- Database and table creation
+- SELECT, DISTINCT
+- WHERE, ORDER BY
+- GROUP BY and HAVING
+- Aggregate functions
+- Joins – INNER, LEFT, RIGHT, FULL
+- Subqueries
+- CASE statements
+- Common Table Expressions (CTEs)
+- Date and string functions
+- Business-based SQL queries
+  
+Module 4: Business Statistics
+- Introduction to statistics
+- Population and sample
+- Mean, Median and Mode
+- Minimum and Maximum
+- Range and Variance
+- Standard Deviation
+- Percentages and ratios
+- Correlation concepts
+- Trend analysis
+- Business interpretation of statistical results
+  
+Module 5: Power BI Introduction
+- Introduction to Microsoft Power BI
+- Power BI Desktop installation
+- Power BI architecture
+- Power BI Desktop interface
+- Power BI Service introduction
+- Power BI workflow
+- Importing Excel and CSV files
+- Connecting to SQL Server / MySQL
+- Connecting to multiple data sources
+
+Module 6: Power Query – Data Cleaning and Transformation
+- Introduction to Power Query
+- Query Editor interface
+- Data profiling
+- Removing duplicates
+- Handling null and missing values
+- Changing data types
+- Splitting and merging columns
+- Replace values
+- Conditional columns
+- Custom columns
+- Merge Queries
+- Append Queries
+- Pivot and Unpivot
+- Group By
+- Data transformation using M language
+- Applied steps and query management
+  
+Module 7: Data Modeling in Power BI
+- Introduction to data modeling
+- Fact tables and dimension tables
+- Primary keys and foreign keys
+- Relationships between tables
+- One-to-one relationships
+- One-to-many relationships
+- Many-to-many relationships
+- Active and inactive relationships
+- Star schema
+- Snowflake schema
+- Date table creation
+- Data model optimization
+- Filter direction and relationship management
+  
+Module 8: DAX – Data Analysis Expressions
+- Introduction to DAX
+- Calculated Columns
+- Measures
+- Difference between measures and columns
+- SUM, AVERAGE, COUNT and DISTINCTCOUNT
+- SUMX, AVERAGEX and COUNTX
+- CALCULATE function
+- FILTER function
+- ALL and ALLEXCEPT
+- RELATED and RELATEDTABLE
+- IF and SWITCH
+- DIVIDE
+- Time Intelligence functions
+- TOTALYTD
+- SAMEPERIODLASTYEAR
+- DATEADD
+- Running totals
+- Year-over-Year (YoY) growth
+- Month-over-Month (MoM) growth
+- Dynamic KPIs
+  
+Module 9: Power BI Visualizations
+- Bar and Column Charts
+- Line and Area Charts
+- Pie and Donut Charts
+- Combo Charts
+- Table and Matrix
+- Card and KPI visuals
+- Gauge charts
+- Funnel charts
+- Waterfall charts
+- Scatter charts
+- Map visualizations
+- Slicers and Filters
+- Drill Down and Drill Through
+- Report Page Tooltips
+- Bookmarks and Buttons
+- Conditional Formatting
+- Interactive Dashboard Development
+
+Module 10: Advanced Power BI Concepts
+- Advanced DAX calculations
+- Advanced Time Intelligence
+- Dynamic titles
+- Dynamic measures
+- Field Parameters
+- What-if Parameters
+- Row-Level Security (RLS)
+- Object-Level Security concepts
+- Performance Analyzer
+- Dashboard optimization
+- Data refresh
+- Scheduled refresh
+- Power BI Service
+- Publishing reports
+- Workspaces
+- Apps and dashboards
+- Sharing and collaboration
+- Power BI Gateway introduction
+  
+Module 11: Domain Knowledge and Business KPIs
+Students learn how analytics is implemented across different industries.
+Domain	Important KPIs
+Finance	Revenue, Expenses, Profit, Profit Margin, Budget Variance
+Sales	Sales Growth, Target Achievement, Average Order Value
+Banking	Loan Amount, NPA, EMI Collections, Default Rate
+HR	Headcount, Attrition Rate, Employee Turnover
+Retail	Inventory Turnover, Stock Availability, Sales
+E-commerce	Orders, Returns, Customer Lifetime Value
+Supply Chain	Delivery Performance, Lead Time, Inventory Levels
+  
+Module 12: Real-Time Power BI Projects
+
+Project 1: Sales Performance Analytics Dashboard
+- Sales and revenue analysis
+- Product-wise and region-wise performance
+- Monthly sales trends
+- Target vs achievement
+- Top 10 customers and products
+
+Project 2: Financial Analytics Dashboard
+- Revenue and expense analysis
+- Profit and loss reporting
+- Budget vs actual analysis
+- Monthly cash flow
+- Financial KPI monitoring
+
+Project 3: HR Analytics Dashboard
+- Employee headcount
+- Department-wise employee analysis
+- Attrition analysis
+- Salary distribution
+- Employee performance
+
+Project 4: E-commerce Analytics Dashboard
+- Customer segmentation
+- Order and revenue analysis
+- Product performance
+- Returns analysis
+- Customer purchasing trends
+
+Project 5: Supply Chain and Inventory Analytics
+- Inventory monitoring
+- Stock availability
+- Supplier performance
+- Order fulfillment
+- Delivery performance
+
+
+
+Additional career preparation
+  
+Topic	                          Coverage
+Resume building	              Power BI skills and project descriptions
+GitHub portfolio	            Upload project documentation and screenshots
+LinkedIn profile	            Professional profile optimization
+Interview preparation	        Power BI technical questions
+DAX interview questions	      Practical DAX problem-solving
+SQL interview questions	      Query-writing exercises
+Mock interviews              	Technical and project-based interviews
+Business case studies	        Real-world analytical scenarios
+Project presentation	        Explaining dashboards to clients
