@@ -1,0 +1,264 @@
+Course Name: Data Science with Python – Practical Training Program
+
+Course Duration: 3 Months (12 Weeks)
+
+Recommended Training Hours: 120 Hours
+- Monday to Friday: 2 Hours per day
+- Saturday and Sunday: Holidays / Practice
+- Theory and practical sessions conducted parallelly.
+- Hands-on exercises, assignments and real-time projects.
+
+Course Objectives
+By the end of this course, students will be able to:
+1. Understand Data Science concepts and methodologies.
+2. Perform data analysis using Python.
+3. Clean, transform and manipulate datasets.
+4. Perform Exploratory Data Analysis (EDA).
+5. Create data visualizations and dashboards.
+6. Apply statistical techniques to business problems.
+7. Build Machine Learning models.
+8. Evaluate and improve ML model performance.
+9. Work on real-time industry-oriented projects.
+10. Understand how Data Science supports business decision-making.
+
+Module 1: Introduction to Data Science
+- What is Data Science?
+- Data Science vs Data Analytics vs Business Analytics
+- Data Science Life Cycle
+- Applications of Data Science
+- Roles and responsibilities of Data Scientists
+- Structured, Semi-Structured and Unstructured Data
+- Understanding business problems
+- Introduction to Python for Data Science
+  
+Module 2: Python Programming Fundamentals
+- Introduction to Python
+- Python installation and environment setup
+- Anaconda and Jupyter Notebook
+- Python variables and data types
+- Operators
+- Conditional statements
+- Loops (for and while)
+- Strings and string operations
+- Lists, Tuples, Sets and Dictionaries
+- Functions and Lambda functions
+- List comprehension
+- Exception handling
+- File handling (CSV, TXT, JSON)
+- Modules and packages
+- Object-Oriented Programming basics
+  
+Module 3: NumPy
+- Introduction to NumPy
+- NumPy arrays
+- Array creation
+- Array indexing and slicing
+- Array reshaping
+- Mathematical operations
+- Statistical operations
+- Broadcasting
+- Filtering and sorting arrays
+- Handling missing values
+- Random number generation
+  
+Module 4: Pandas
+- Introduction to Pandas
+- Series and DataFrames
+- Importing CSV and Excel files
+- Reading JSON files
+- DataFrame operations
+- Selecting and filtering data
+- Sorting and grouping
+- Handling missing values
+- Removing duplicates
+- Data type conversion
+- GroupBy operations
+- Merge, Join and Concatenation
+- Apply, Map and Lambda functions
+- Pivot tables
+- Data cleaning and transformation
+
+Module 5: Statistics for Data Science
+- Introduction to Statistics
+- Population and Sample
+- Types of Data
+- Mean, Median and Mode
+- Range and Variance
+- Standard Deviation
+- Percentiles and Quartiles
+- Interquartile Range (IQR)
+- Probability concepts
+- Probability distributions
+- Normal Distribution
+- Binomial Distribution
+- Correlation and Covariance
+- Hypothesis Testing
+- Null and Alternative Hypothesis
+- P-value
+- T-test and Chi-square test
+- Confidence Intervals
+- A/B Testing fundamentals
+  
+Module 6: Exploratory Data Analysis (EDA)
+- What is EDA?
+- EDA process and methodology
+- Understanding datasets
+- Data profiling
+- Data quality assessment
+- Missing value analysis
+- Outlier detection
+- Univariate analysis
+- Bivariate analysis
+- Multivariate analysis
+- Correlation analysis
+- Feature relationships
+- Business insights generation
+  
+Module 7: Data Visualization Using Python
+- Introduction to Matplotlib
+- Line charts
+- Bar charts
+- Pie charts
+- Histograms
+- Scatter plots
+- Box plots
+- Subplots
+- Customizing charts
+- Introduction to Seaborn
+- Distribution plots
+- Count plots
+- Pair plots
+- Heatmaps
+- Violin plots
+- Categorical plots
+- Advanced visualization techniques
+  
+Module 8: SQL for Data Science – Fundamentals
+- Introduction to SQL
+- Database concepts
+- CREATE, INSERT, UPDATE and DELETE
+- SELECT statements
+- WHERE and ORDER BY
+- GROUP BY and HAVING
+- Aggregate functions
+- Joins
+- Subqueries
+- CTE basics
+- Connecting Python with MySQL
+- Fetching database records using Python
+  
+Module 9: Introduction to Machine Learning
+- What is Machine Learning?
+- AI vs ML vs Deep Learning
+- Applications of Machine Learning
+- Types of Machine Learning
+- Supervised Learning
+- Unsupervised Learning
+- Reinforcement Learning fundamentals
+- Machine Learning life cycle
+- Training and Testing datasets
+- Model development process
+  
+Module 10: Data Preprocessing and Feature Engineering
+- Data preprocessing techniques
+- Handling missing values
+- Handling categorical variables
+- Label Encoding
+- One-Hot Encoding
+- Feature scaling
+- Standardization
+- Normalization
+- Outlier treatment
+- Feature selection
+- Feature engineering
+- Train-Test Split
+- Cross-validation
+- Data leakage fundamentals
+  
+Module 11: Machine Learning Algorithms
+
+Supervised Learning – Regression
+- Linear Regression
+- Multiple Linear Regression
+- Polynomial Regression
+- Decision Tree Regression
+- Random Forest Regression
+Supervised Learning – Classification
+- Logistic Regression
+- K-Nearest Neighbors (KNN)
+- Decision Tree Classification
+- Random Forest Classification
+- Support Vector Machine (SVM)
+- Naive Bayes
+Unsupervised Learning
+- K-Means Clustering
+- Hierarchical Clustering
+- DBSCAN fundamentals
+- Principal Component Analysis (PCA)
+  
+Module 12: Model Evaluation and Deployment Basics
+- Regression evaluation metrics
+- MAE, MSE and RMSE
+- R-Squared
+- Classification accuracy
+- Precision and Recall
+- F1 Score
+- Confusion Matrix
+- ROC Curve and AUC
+- Overfitting and Underfitting
+- Hyperparameter tuning
+- GridSearchCV
+- RandomizedSearchCV
+- Model saving using Pickle and Joblib
+- Introduction to Streamlit
+- Basic ML application deployment
+
+  
+  
+Industry-Oriented Real-Time Projects
+
+Project 1: Customer Churn Prediction
+
+Domain: Banking / Telecom
+- Analyze customer behavior.
+- Identify customers likely to leave.
+- Build a classification model.
+- Recommend customer retention strategies.
+Tools: Python, Pandas, Seaborn, Scikit-learn.
+
+Project 2: Loan Approval Prediction
+
+Domain: Banking and Finance
+- Analyze loan applicant information.
+- Study income, credit history and loan amount.
+- Build a loan approval classification model.
+- Evaluate model performance.
+Tools: Python, Pandas, NumPy, Scikit-learn.
+
+Project 3: Sales Prediction and Forecasting
+
+Domain: Retail / E-commerce
+- Analyze historical sales.
+- Identify sales trends.
+- Understand seasonal patterns.
+- Build a sales prediction model.
+Tools: Python, Pandas, Matplotlib, Scikit-learn.
+
+Project 4: Customer Segmentation
+
+Domain: Marketing / Banking
+- Analyze customer demographics.
+- Identify customer groups.
+- Apply K-Means clustering.
+- Generate marketing recommendations.
+Tools: Python, Pandas, Seaborn, Scikit-learn.
+
+
+Recommended Course Structure is:
+1. Concept Explanation: Explain every topic with real-world examples.
+2. Live Coding: Demonstrate Python programs during class.
+3. Domain-Based Learning: Use Banking, Finance, Retail, Healthcare and E-commerce datasets.
+4. Daily Practice: Provide coding exercises and assignments.
+5. Weekly Assessments: Conduct practical tests.
+6. Project-Based Learning: Build real-time business problem-solving projects.
+7. Interview Preparation: Include technical questions and project explanation sessions.
