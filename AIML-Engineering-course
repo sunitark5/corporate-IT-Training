@@ -1,0 +1,203 @@
+This syllabus is designed as a practical, industry-oriented AI/ML Engineering program covering Python programming, mathematics, statistics, data analytics, machine learning, deep learning, Generative AI, and real-time projects.
+
+Recommended course structure
+- Duration: 3 Months (12 Weeks)
+- Total training hours: 120 Hours
+- Daily duration: 2 Hours
+- Training days: Monday to Friday
+- Learning approach: 40% Theory + 60% Practical
+- Programming language: Python
+- Tools: Jupyter Notebook, Google Colab, VS Code
+- Projects: Individual and industry-oriented projects
+
+
+MODULE 1: Python Programming for AI/ML
+1. Introduction to Artificial Intelligence
+2. AI vs ML vs Deep Learning vs Generative AI
+3. Python installation and environment setup
+4. Python variables and data types
+5. Operators and conditional statements
+6. Loops – for and while
+7. Lists, tuples, sets and dictionaries
+8. Functions and lambda functions
+9. Object-Oriented Programming (OOP)
+10. Exception handling
+11. File handling
+12. Modules and packages
+
+
+MODULE 2: Mathematics and Statistics for ML
+1. Descriptive statistics
+2. Mean, median and mode
+3. Variance and standard deviation
+4. Probability concepts
+5. Conditional probability
+6. Normal distribution
+7. Hypothesis testing
+8. Correlation and covariance
+9. Linear algebra fundamentals
+10. Vectors and matrices
+11. Matrix operations
+12. Introduction to calculus and gradients
+
+MODULE 3: Data Analytics and Data Preprocessing
+1. NumPy fundamentals
+2. Pandas Series and DataFrames
+3. Data importing – CSV, Excel, JSON
+4. Data cleaning
+5. Missing value treatment
+6. Duplicate data handling
+7. Outlier detection
+8. Data transformation
+9. Feature engineering
+10. Data visualization using Matplotlib
+11. Seaborn visualizations
+12. Exploratory Data Analysis (EDA)
+
+MODULE 4: Machine Learning Fundamentals
+1. Introduction to Machine Learning
+2. Types of Machine Learning
+3. Supervised Learning
+4. Unsupervised Learning
+5. Reinforcement Learning overview
+6. ML lifecycle
+7. Training and testing datasets
+8. Train-test split
+9. Cross-validation
+10. Bias and variance
+11. Overfitting and underfitting
+12. Scikit-learn introduction
+
+MODULE 5: Supervised Machine Learning Algorithms
+1. Linear Regression
+2. Multiple Linear Regression
+3. Polynomial Regression
+4. Logistic Regression
+5. K-Nearest Neighbors (KNN)
+6. Decision Trees
+7. Random Forest
+8. Support Vector Machines (SVM)
+9. Naive Bayes
+10. Gradient Boosting
+11. XGBoost introduction
+12. Classification and regression evaluation
+Evaluation metrics:
+- Accuracy, Precision, Recall and F1-score
+- Confusion Matrix
+- ROC-AUC
+- MAE, MSE, RMSE and R²
+
+MODULE 6: Unsupervised Machine Learning
+1. Introduction to clustering
+2. K-Means Clustering
+3. Hierarchical Clustering
+4. DBSCAN
+5. Customer segmentation
+6. Dimensionality reduction
+7. Principal Component Analysis (PCA)
+8. Association Rule Mining
+9. Apriori Algorithm
+10. Anomaly detection
+
+MODULE 7: Deep Learning and Neural Networks
+1. Introduction to Deep Learning
+2. Artificial Neural Networks (ANN)
+3. Neurons and layers
+4. Activation functions
+5. Forward propagation
+6. Backpropagation
+7. Gradient Descent
+8. Loss functions
+9. Optimizers
+10. TensorFlow and Keras
+11. Model training
+12. Model evaluation
+Practical: Neural Network for Customer Churn Prediction.
+
+MODULE 8: Natural Language Processing (NLP)
+1. Introduction to NLP
+2. Text preprocessing
+3. Tokenization
+4. Stopword removal
+5. Stemming and Lemmatization
+6. Bag of Words
+7. TF-IDF
+8. Word Embeddings
+9. Sentiment Analysis
+10. Text Classification
+11. Introduction to Transformers
+
+MODULE 9: Generative AI and Large Language Models
+1. Introduction to Generative AI
+2. Generative AI vs Traditional AI
+3. Large Language Models (LLMs)
+4. Transformer architecture concepts
+5. Tokens and embeddings
+6. Prompt Engineering
+7. System and user prompts
+8. OpenAI API fundamentals
+9. Hugging Face introduction
+10. Introduction to LangChain
+11. Retrieval-Augmented Generation (RAG)
+12. Vector databases fundamentals
+Practical: Build an AI-powered question-answering application using documents.
+
+MODULE 10: AI Application Development and Deployment
+1. AI application development
+2. Flask / FastAPI introduction
+3. REST API fundamentals
+4. Streamlit application development
+5. Model serialization using Pickle and Joblib
+6. Model deployment
+7. Git and GitHub basics
+8. Docker fundamentals
+9. Cloud AI deployment overview
+10. Model monitoring fundamentals
+
+MODULE 11: AI/ML Capstone Projects
+1. Business problem identification
+2. Dataset collection
+3. Data preprocessing
+4. Exploratory Data Analysis
+5. Feature engineering
+6. Algorithm selection
+7. Model development
+8. Model evaluation
+9. Application development
+10. Project deployment
+11. GitHub project documentation
+12. Project presentation and viva
+
+
+Industry-oriented project list
+The following projects can be included in student practical sessions and portfolios.
+
+1. Loan Approval Prediction
+- Domain: Banking and Finance
+- Algorithm: Logistic Regression, Random Forest
+- Predict loan approval based on applicant details.
+
+2. Customer Churn Prediction
+- Domain: Banking / Telecom
+- Algorithm: Random Forest, XGBoost
+- Identify customers likely to discontinue services.
+
+3. Credit Card Fraud Detection
+- Domain: Banking
+- Algorithm: Isolation Forest, Random Forest
+- Identify suspicious financial transactions.
+
+4. Customer Segmentation
+- Domain: Retail / E-commerce
+- Algorithm: K-Means
+- Segment customers based on purchasing behaviour.
+
+5. House Price Prediction
+- Domain: Real Estate
+- Algorithm: Linear Regression, Random Forest
+- Estimate property prices based on features.
+
+6. AI Chatbot using Generative AI
+- Domain: Customer Support
+- Technologies: Python, LLM, LangChain, RAG
+- Build an intelligent chatbot that answers questions from business documents.
